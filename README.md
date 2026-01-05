@@ -1,2 +1,2 @@
 # Demo
-Work in progress
+Project Idea
